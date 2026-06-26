@@ -1,6 +1,6 @@
 # CJR: Rumo ao Sábado Junior
 
-Jogo web feito em **Vite + Phaser**.
+Versão Vite + Phaser pronta para rodar localmente e para deploy na Vercel.
 
 ## Rodar localmente
 
@@ -9,44 +9,25 @@ npm install
 npm run dev
 ```
 
-Abra o link que aparecer no terminal, normalmente:
+Abra o link que aparecer no terminal, normalmente `http://localhost:5173`.
 
-```txt
-http://localhost:5173
-```
+## Deploy na Vercel
+
+Se a raiz do repositório for esta pasta, a Vercel deve detectar Vite automaticamente.
+
+Configurações recomendadas:
+
+- Framework Preset: Vite
+- Install Command: `npm install`
+- Build Command: `npm run build`
+- Output Directory: `dist`
+
+Se o repositório tiver uma pasta acima e o projeto estiver dentro de `cjr_rumo_sabado_junior_vite_phaser_vercel_ready`, ajuste o **Root Directory** na Vercel para essa pasta.
 
 ## Controles
 
-- `Espaço`, `↑` ou `W`: pular
-- `D` ou `→`: acelerar
-- `R`: reiniciar a corrida
+- Espaço / ↑ / W: pular
+- D / →: acelerar
+- R: reiniciar
 
-## O que mudou nesta versão
-
-- Caminho maior: `16800px` de largura.
-- Fundo genérico durante quase toda a corrida.
-- Personalização CJR / Sábado Junior aparece só no final.
-- Itens no mapa ficam sem título e sem círculo/marcador.
-- Itens flutuantes estão mais difíceis de pegar, com área de coleta menor.
-- É possível chegar ao final sem pegar tudo.
-- Se faltar item no final, aparece a mensagem de erro e o botão “jogar novamente”.
-- Os botões “jogar de novo” / “jogar novamente” reiniciam direto a corrida, sem voltar para a tela inicial.
-- Não existe mais opção de voltar durante a corrida: se passou do item, esqueceu.
-
-## Itens
-
-Os itens estão em `public/assets/items/`:
-
-- `cracha.png`
-- `agua.png`
-- `focatia.png`
-- `manual_congressista.png`
-- `ingresso_sabado_junior.png`
-
-A Focatia fica no chão. Os outros itens ficam flutuando.
-
-## Correção desta versão
-
-- Botão final “jogar novamente” corrigido.
-- Ao clicar, a corrida reinicia direto do começo, sem voltar para a tela inicial.
-- O botão final agora usa uma área de clique fixa na câmera para não quebrar quando o mapa está no fim.
+A corrida não permite voltar. Se passou do item, passou.
